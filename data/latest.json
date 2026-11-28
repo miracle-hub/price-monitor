@@ -272,6 +272,22 @@
     "quoteCount": 3
   },
   {
+    "name": "菜籽粕[菜粕]",
+    "category": "vitamin",
+    "spec": "一级",
+    "unit": "元/吨",
+    "region": "",
+    "price": 2313800.0,
+    "prevPrice": 2313800.0,
+    "changeRate": 0.0,
+    "updatedAt": "2026-11-28",
+    "source": "mobaobuy",
+    "isSample": false,
+    "avgPrice": 2313800.0,
+    "brandCount": 1,
+    "quoteCount": 1
+  },
+  {
     "name": "小麦麸[麸皮]",
     "category": "vitamin",
     "spec": "",
@@ -651,9 +667,9 @@
     "updatedAt": "2026-11-28",
     "source": "mobaobuy",
     "isSample": false,
-    "avgPrice": 71500.0,
-    "brandCount": 4,
-    "quoteCount": 6
+    "avgPrice": 71100.0,
+    "brandCount": 3,
+    "quoteCount": 5
   },
   {
     "name": "蛋壳粉",
@@ -992,6 +1008,60 @@
     "quoteCount": 2
   },
   {
+    "name": "丙酮",
+    "displayName": "丙酮",
+    "category": "solvent",
+    "spec": "优等品",
+    "unit": "元/吨",
+    "region": "全国",
+    "price": 7550.0,
+    "priceLabel": "当日参考价",
+    "source": "金投网",
+    "sourceUrl": "https://jiage.cngold.org/c/2026-11-27/c10909367.html",
+    "isSample": false,
+    "avgPrice": null,
+    "brandCount": null,
+    "quoteCount": null,
+    "updatedAt": "2026-11-28",
+    "changeRate": -0.98
+  },
+  {
+    "name": "冰醋酸",
+    "displayName": "醋酸",
+    "category": "solvent",
+    "spec": "优等品",
+    "unit": "元/吨",
+    "region": "全国",
+    "price": 3640.0,
+    "priceLabel": "当日参考价",
+    "source": "金投网",
+    "sourceUrl": "https://jiage.cngold.org/c/2026-11-27/c10909369.html",
+    "isSample": false,
+    "avgPrice": null,
+    "brandCount": null,
+    "quoteCount": null,
+    "updatedAt": "2026-11-28",
+    "changeRate": -1.18
+  },
+  {
+    "name": "二甲苯",
+    "displayName": "二甲苯",
+    "category": "solvent",
+    "spec": "异构级",
+    "unit": "元/吨",
+    "region": "全国",
+    "price": 6837.5,
+    "priceLabel": "当日参考价",
+    "source": "金投网",
+    "sourceUrl": "https://jiage.cngold.org/c/2026-11-27/c10909246.html",
+    "isSample": false,
+    "avgPrice": null,
+    "brandCount": null,
+    "quoteCount": null,
+    "updatedAt": "2026-11-28",
+    "changeRate": -0.22
+  },
+  {
     "name": "甲醇",
     "displayName": "甲醇",
     "category": "solvent",
@@ -1007,7 +1077,7 @@
     "brandCount": null,
     "quoteCount": null,
     "updatedAt": "2026-11-28",
-    "changeRate": -0.38
+    "changeRate": 0.0
   },
   {
     "name": "乙醇",
